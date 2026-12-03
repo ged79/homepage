@@ -77,6 +77,13 @@ const WORKS: {
     tag: "주문 · 결제",
   },
   {
+    type: "복지기관 홈페이지 · 유지관리",
+    title: "영동군노인복지관",
+    url: "https://ydsilver.co.kr/",
+    img: "/works/ydsilver.jpg",
+    tag: "충북 · 영동",
+  },
+  {
     type: "복지기관 홈페이지",
     title: "청산노인복지센터",
     url: "https://timely-pixie-6670b8.netlify.app/",
@@ -177,7 +184,7 @@ export default function AiHome() {
           <div className="grid items-center gap-10 lg:grid-cols-[auto_1px_1fr]">
             <div className="grid grid-cols-3 gap-3 sm:flex sm:flex-wrap sm:gap-x-12 sm:gap-y-6">
               {[
-                { n: "8건", l: "구축 · 운영 프로젝트" },
+                { n: "9건", l: "구축 · 운영 프로젝트" },
                 { n: "713건", l: "게시물 무손실 이관" },
                 { n: "0건", l: "웹 접근성 자동점검 위반" },
               ].map((x) => (
